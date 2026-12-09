@@ -1,0 +1,18 @@
+{
+  "name": "cryo-logistics",
+  "version": "1.0.0",
+  "title": "Cryo Logistics: Refrigerated & Cryostasis Storage",
+  "author": "Dmitrii Berezhnyi (mrfox365)",
+  "contact": "mrfoxxx365@gmail.com",
+  "homepage": "https://github.com/mrfox365",
+  "factorio_version": "2.1",
+  "dependencies": [
+    "base >= 2.0.0",
+    "space-age >= 2.0.0"
+  ],
+  "quality_required": true,
+  "space_travel_required": true,
+  "spoiling_required": true,
+  "freezing_required": true,
+  "description": "Adds 3 tiers of active thermodynamic logistic storage chests (Refrigerated Chest, Isothermal Freezer, and Cryostasis Chamber) with switchable logistic modes (Buffer, Requester, Storage, Passive Provider, Active Provider), dynamic load-based power consumption, quality scaling for both storage and preservation efficiency, and full vacuum stasis on space platforms."
+}
